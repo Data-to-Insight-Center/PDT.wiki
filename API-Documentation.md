@@ -1,42 +1,6 @@
 <body class="home">
 
   <div class="container">
-    <header>
-      <div id="header" class="column first last span-20">
-        <div id="site-name" class="column span-18 append-1 prepend-1 first last"><a href="index.html">RepoServices</a></div>
-        <div id="primary" class="column span-18 append-1 prepend-1 first last">
-          <ul class="navigation">
-            <li id="nav-rest"><a href="rest.html">REST</a></li>
-            <li id="nav-data"><a href="model.html">Data Model</a></li>
-            <li id="nav-downloads"><a href="downloads.html">Files and Libraries</a></li>
-          </ul>
-        </div>
-        <div>
-          <ul class="xbreadcrumbs" id="breadcrumbs">
-            <li>
-              <a href="index.html" class="home">Home</a> &gt;
-            </li>
-            <li>
-              <a href="rest.html">REST</a> &gt;
-              <ul>
-                <li><a href="model.html">Data Model</a></li>
-                <li><a href="rest.html">REST</a></li>
-                <li><a href="downloads.html">Files and Libraries</a></li>
-              </ul>
-            </li>
-            <li class="current">
-              <a href="resource_RepoServices.html">RepoServices</a>
-              <ul>
-                <li><a href="resource_PeopleServices.html">PeopleServices</a></li>
-                <li><a href="resource_RepoServices.html">RepoServices</a></li>
-                <li><a href="resource_ROServices.html">ROServices</a></li>
-                <li><a href="resource_SearchService.html">SearchService</a></li>
-              </ul>
-            </li>
-          </ul>
-        </div>
-      </div>
-    </header>
     <div id="main" class="column first last span-20">
       <h1>RepoServices</h1>
       <h1>/repositories</h1>
